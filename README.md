@@ -52,7 +52,7 @@ válidos; o repositório, por si só, não os cria.
 
 ## Segurança
 
-Não publique credenciais, dados de clientes nem capturas de tela sem revisão.
+Como são dados ficticios credenciais, dados de clientes reais não existem.
 O `.gitignore` exclui arquivos de ambiente, ambientes virtuais, PDFs e
 exportações locais terminadas em `.local.json`. Antes de enviar alterações,
 revise os arquivos preparados com `git status` e `git diff --cached`.
